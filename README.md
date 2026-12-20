@@ -7,7 +7,11 @@
 <!-- ANIMATED HEADER -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,50:0F172A,100:164E63&text=PITAMBER%20RANEESH%20JOGA&fontSize=38&fontColor=67E8F9&fontAlignY=38&animation=fadeIn&desc=FULL%20STACK%20DEVELOPER%20%7C%20AI%20%26%20ML%20%7C%20DATA%20SCIENCE&descSize=15&descAlignY=58&descColor=CBD5E1" width="100%"/>
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:164E63&height=220&section=header&text=PITAMBER%20RANEESH%20JOGA&fontSize=38&fontColor=67E8F9&fontAlignY=38&animation=fadeIn&desc=FULL%20STACK%20DEVELOPER%20%7C%20AI%20%26%20ML%20%7C%20DATA%20SCIENCE&descSize=15&descAlignY=58&descColor=CBD5E1"
+    width="100%"
+    alt="Animated Profile Header"
+  />
 </p>
 
 <!-- PORTFOLIO -->
