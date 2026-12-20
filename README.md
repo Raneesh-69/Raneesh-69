@@ -1,10 +1,10 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=250&section=header&text=RANEESH%20JOGA&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20ML%20Engineer%20in%20the%20making%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20Data%20Storyteller&descSize=18&descAlignY=58" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=250&section=header&text=RANEESH%20JOGA&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20and%20ML%20Engineer%20in%20the%20making%20%7C%20Full%20Stack%20Developer%20%7C%20Data%20Storyteller&descSize=18&descAlignY=58" width="100%" alt="header" />
 
 <a href="https://raneesh-portfolio.netlify.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF7A59&center=true&vCenter=true&width=760&height=60&lines=%F0%9F%91%8B+Hi%2C+I%27m+Pitamber+Raneesh+Joga;%F0%9F%A4%96+Building+intelligent+systems+with+Python+%26+ML;%F0%9F%8C%90+Crafting+full-stack+apps+that+actually+ship;%F0%9F%93%8A+Turning+raw+data+into+real+decisions;%E2%9A%A1+Think.+Build.+Innovate.+Repeat." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF7A59&center=true&vCenter=true&width=760&height=60&lines=%F0%9F%91%8B+Hi%2C+I%27m+Pitamber+Raneesh+Joga;%F0%9F%A4%96+Building+intelligent+systems+with+Python+and+ML;%F0%9F%8C%90+Crafting+full-stack+apps+that+actually+ship;%F0%9F%93%8A+Turning+raw+data+into+real+decisions;%E2%9A%A1+Think.+Build.+Innovate.+Repeat." alt="Typing SVG" />
 </a>
 
 <br/>
@@ -31,7 +31,7 @@
 
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="62%" valign="top" align="left">
 
 I'm **Pitamber Raneesh Joga**, an **AI & Machine Learning student** passionate about software engineering, intelligent systems and modern web technologies.
 
@@ -47,7 +47,7 @@ I enjoy building **end-to-end applications**, exploring machine learning models,
 > ### *"Think. Build. Innovate. Repeat."*
 
 </td>
-<td width="38%" valign="top" align="center">
+<td width="38%" valign="top" align="left">
 
 ```python
 class RaneeshJoga:
@@ -369,11 +369,7 @@ class RaneeshJoga:
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Raneesh-69&theme=tokyo-night&hide_border=true&color=FF7A59&line=FF7A59&point=ffffff&area=true&area_color=FF7A59" width="100%" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Raneesh-69&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" />
+<img src="https://ghchart.rshah.org/FF7A59/Raneesh-69" width="90%" alt="Contribution chart" />
 
 </div>
 
