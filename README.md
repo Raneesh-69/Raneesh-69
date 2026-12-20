@@ -47,23 +47,7 @@ I enjoy building **end-to-end applications**, exploring machine learning models,
 > ### *"Think. Build. Innovate. Repeat."*
 
 </td>
-<td width="38%" valign="top" align="left">
 
-```python
-class RaneeshJoga:
-    name     = "Pitamber Raneesh Joga"
-    role     = "AI/ML Student & Builder"
-    location = "Hyderabad, India"
-    stack    = ["Python", "ML/DL", "React",
-                "FastAPI", "Docker"]
-    exploring = ["GenAI", "Agents", "MLOps"]
-    motto    = "Think. Build. Innovate. Repeat."
-
-    def now(self):
-        return "Shipping something new 🚀"
-```
-
-</td>
 </tr>
 </table>
 
