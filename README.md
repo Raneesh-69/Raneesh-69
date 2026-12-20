@@ -253,52 +253,7 @@ Personal portfolio showcasing projects, technical skills and professional inform
 
 ---
 
-<h2 align="center">📜 CERTIFICATE SHOWCASE</h2>
 
-<p align="center">
-  <i>A visual showcase of my certifications and continuous learning journey.</i>
-</p>
-
-**Certificate image directory:**
-
-```text
-Raneesh-69/
-│
-├── README.md
-│
-└── assets/
-    └── certificates/
-        ├── machine-learning.png
-        ├── ibm-data-science.png
-        ├── meta-full-stack.png
-        ├── devops-mastery.png
-        ├── kaggle-python.png
-        ├── kaggle-pandas.png
-        └── other-certificates.png
-```
-
-**Certificate gallery:**
-
-<p align="center">
-  <img src="assets/certificates/machine-learning.png" width="48%" alt="Machine Learning Certificate"/>
-  <img src="assets/certificates/ibm-data-science.png" width="48%" alt="IBM Data Science Certificate"/>
-</p>
-
-<p align="center">
-  <img src="assets/certificates/meta-full-stack.png" width="48%" alt="Meta Full Stack Certificate"/>
-  <img src="assets/certificates/devops-mastery.png" width="48%" alt="DevOps Certificate"/>
-</p>
-
-<p align="center">
-  <img src="assets/certificates/kaggle-python.png" width="48%" alt="Kaggle Python Certificate"/>
-  <img src="assets/certificates/kaggle-pandas.png" width="48%" alt="Kaggle Pandas Certificate"/>
-</p>
-
-<p align="center">
-  <i>Add your remaining original certificate images using the same layout.</i>
-</p>
-
----
 
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
 
