@@ -1,22 +1,27 @@
-# 👋 Hey, I'm Pitamber Raneesh Joga!
+# 👋 Hi, I'm Pitamber Raneesh Joga!
 
-<div align="center">
+<h3 align="center">🤖 AI & Machine Learning | Software Developer | Tech Enthusiast</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=750&lines=Full+Stack+Developer+%F0%9F%92%BB;AI+%26+Machine+Learning+Enthusiast+%F0%9F%A4%96;Python+%7C+React+%7C+JavaScript;Building+Ideas+Into+Reality+%E2%9C%A8;Always+Learning.+Always+Building." alt="Typing SVG" />
+<p align="center">
+  <a href="https://raneesh-portfolio.netlify.app">
+    <img src="https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Visit My Portfolio"/>
+  </a>
+  <a href="https://github.com/Raneesh-69">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
-<br/>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=00d9ff)](https://github.com/YOUR_GITHUB_USERNAME)
-[![GitHub followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&color=blue)](https://github.com/YOUR_GITHUB_USERNAME?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?style=for-the-badge&color=yellow)](https://github.com/YOUR_GITHUB_USERNAME?tab=repositories)
-
-</div>
+<p align="center">
+  <i>Building intelligent systems and turning ideas into reality.</i>
+</p>
 
 ---
 
 ## 🚀 About Me
 
-I'm **Pitamber Raneesh Joga**, a passionate technology enthusiast exploring the intersection of software engineering, artificial intelligence, and modern web development.
+I'm **Pitamber Raneesh Joga**, a passionate technology enthusiast exploring the intersection of software engineering, artificial intelligence, and modern web development.</p>
+
+[Continue with the remaining sections of your existing README below.]
 
 - 💻 Interested in Full-Stack Development and Software Engineering.
 - 🤖 Exploring Artificial Intelligence, Machine Learning and Generative AI.
