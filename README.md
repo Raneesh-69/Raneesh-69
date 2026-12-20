@@ -356,31 +356,23 @@ class RaneeshJoga:
 <br/>
 
 <!-- ===================== GITHUB ANALYTICS ===================== -->
----
-
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-### 💻 Most Used Languages
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raneesh-69&layout=compact&theme=tokyonight&hide_border=true&title_color=FF7A59&langs_count=8" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raneesh-69&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<br/>
 
-<br/><br/>
-
-### 🔥 Contribution Streak
-
-<img width="70%" src="https://streak-stats.demolab.com/?user=Raneesh-69&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=Raneesh-69&theme=tokyonight&hide_border=true&ring=FF7A59&fire=FF7A59&currStreakLabel=FF7A59" />
 
 <br/><br/>
 
-### 📈 Contribution Activity
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Raneesh-69&theme=tokyo-night&hide_border=true&area=true" />
+<img src="https://ghchart.rshah.org/FF7A59/Raneesh-69" width="90%" alt="Contribution chart" />
 
 </div>
 
----
+<br/>
 
 <!-- ===================== SNAKE ===================== -->
 ## 🐍 Contribution Snake
